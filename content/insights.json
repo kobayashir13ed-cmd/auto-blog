@@ -1,102 +1,95 @@
 {
-  "generated_at": "2026-12-07",
+  "generated_at": "2026-12-14",
   "days": 28,
   "growing": [
     "vacuum-quiet-apartment",
     "wifi-extender-2nd-floor",
-    "electric-heater-wattage-cost",
     "webcam-backlight",
-    "panel-heater-wattage-tatami",
     "mousepad-large-desk",
-    "humidifier-tank-capacity-l-runtime",
     "window-condensation-sheet-size-cm",
-    "phone-stand-angle",
+    "humidifier-tank-capacity-l-runtime",
     "kettle-small-quiet",
-    "heating-dry-throat",
-    "static-electricity-winter",
+    "electric-heater-wattage-cost",
+    "phone-stand-angle",
     "shoe-rack-narrow",
-    "foot-heater-efficient",
+    "heating-dry-throat",
+    "panel-heater-wattage-tatami",
+    "static-electricity-winter",
     "printer-newyear-cards",
-    "desk-light-shadow"
+    "foot-heater-efficient",
+    "range-hood-grease",
+    "sdcard-burst-write"
   ],
-  "young": [
-    "microwave-defrost-uneven",
-    "rice-cooker-small-portion"
-  ],
+  "young": [],
   "averages": {
     "growing": {
-      "articles": 16,
-      "body_chars": 4616.2,
-      "title_chars": 27.8,
-      "h2_count": 10.3,
-      "faq_count": 5.6,
+      "articles": 17,
+      "body_chars": 4499.2,
+      "title_chars": 27.6,
+      "h2_count": 10.1,
+      "faq_count": 5.5,
       "products": 2.4,
-      "keyword_in_title_head": 81,
+      "keyword_in_title_head": 82,
       "new_format_share": 88
     },
     "rest": {
-      "articles": 33,
-      "body_chars": 4685.7,
-      "title_chars": 28.4,
-      "h2_count": 10.8,
+      "articles": 34,
+      "body_chars": 4780.8,
+      "title_chars": 28.5,
+      "h2_count": 11.0,
       "faq_count": 5.4,
       "products": 2.9,
-      "keyword_in_title_head": 85,
+      "keyword_in_title_head": 82,
       "new_format_share": 100
     }
   },
   "analysis": {
-    "confidence": "低",
-    "summary": "全体の表示回数354・クリック7と母数が非常に薄く、統計的な断定はできない。その上で傾向を見ると、タイトルに具体的な単位（dB・W・畳・L・cmなど）を含み疑問形で終える記事はimpressions_per_weekが高く、記事キーワードとは異なる言い回し（「2台」「何畳」「db」等）で実際に検索されている例が複数見つかった。",
+    "confidence": "中",
+    "summary": "表示回数合計445・クリック合計11と全体的にまだデータは薄いが、position5〜15位で表示が伸びている記事と、表示がほぼゼロのままの記事に二極化している。見出し構成や文字数の差は小さく、伸びている記事の共通点は『タイトル・見出しに具体的な数値やシチュエーションが入っていること』と『複数の言い回しでクエリに拾われていること』にある。",
     "growing_traits": [
-      "vacuum-quiet-apartment（公開48日・週14.25回表示）は『何dB』というタイトルが『掃除機 db』『掃除機 デシベル』の実検索語と一致している",
-      "wifi-extender-2nd-floor（週12.5回表示）は『2階にWi-Fiが届かない』という悩み提起型タイトルで、クエリは『中継機 2台』『複数台』など台数ニーズに広がっている",
-      "panel-heater-wattage-tatami（週6.0回）・humidifier-tank-capacity-l-runtime（週5.16回）など、単位（W/畳/L）をタイトルに含む記事は公開日数の割に表示が多い",
-      "webcam-backlight（表示29・クリック3、CTR約10%）は『逆光でも顔が暗くならない？』という疑問形タイトルでクリック率が他記事より高い",
-      "伸びているグループは商品数が平均2.4点とやや少なく（非伸長グループ2.9点）、絞り込み比較の方がわずかに良い可能性（仮説・差は小さい）"
+      "数値・単位を前面に出した記事はクエリにヒットしやすい（vacuum-quiet-apartment『掃除機 db』『掃除機 デシベル』でimpressions_per_week16.5、panel-heater-wattage-tatami『パネルヒーター 何畳』でimpressions_per_week4.0）",
+      "台数・場所・人数などシチュエーションを具体化した記事は、1本のキーワードでも複数の言い方で発見されている（wifi-extender-2nd-floorは『2階』『2台』『複数台』など6クエリでimpressions_per_week12.75、kettle-small-quietは『一人暮らし』系4クエリでimpressions_per_week6.0）",
+      "悩みに直結した言い切り型タイトルはCTRが高い傾向（webcam-backlightはposition6.3でCTR16.7%＝6クリック/36表示、全体平均2.5%を大きく上回る）",
+      "旧形式（選び方ガイド）の2本もposition5〜7台と悪くなく、本文が短くてもキーワードが刺さっていれば評価されている仮説がある（heating-dry-throat、foot-heater-efficient）"
     ],
     "weak_traits": [
-      "under-bed-storage-dust、blackout-curtain-gap、desk-cable-management、powerbank-flight-capacity、laptop-stand-neck、quiet-keyboard-office、gaming-mouse-small-handsなどは表示0件。タイトルが『〜比較』『〜3選』で終わる、具体的な数値疑問の提示がないものが多い",
-      "lightweight-gaming-mouse（『何gから？』という疑問形タイトル）でも表示0件のため、疑問形タイトルだけでは不十分で、クエリの実需（検索ボリューム）自体が小さい可能性がある",
-      "外部ガジェット系（SSD, USBハブ, キーボード等）はpositionが取れていても表示自体が少なく、ニッチすぎるキーワード選定の疑いがある",
-      "全体のCTRが2%未満と極端に低く、position5〜15の『あと一歩』記事（humidifier-tank, shoe-rack-narrow, monitor-arm-thick-desk等）でもクリック0件が目立つ"
+      "全51本中17本程度が表示ほぼゼロ（under-bed-storage-dust、blackout-curtain-gap、pollen-bedroom-small等）で、公開から2週間以上経っても需要に当たっていない可能性がある",
+      "position5〜15位の『あと一歩』記事が多いのにクリックがほぼ出ていない（wifi-extender-2nd-floor、mousepad-large-desk、humidifier-tank-capacity-l-runtime、kettle-small-quiet等）。表示はあるのでタイトル・見出しの訴求力不足が疑われる",
+      "伸びている記事群とそれ以外で本文量・見出し数・FAQ数・商品数にはっきりした差はなく（body_chars 4499 vs 4781、h2_count 10.1 vs 11.0など）、構成量の差が成績を分けているわけではなさそう"
     ],
     "plan_rules": [
-      "企画段階で、タイトルに必ず1つ具体的な単位（W・dB・L・畳・cm・分・gなど）を入れ、文末を『〜は？』『〜ですか』のような疑問形にする",
-      "キーワード選定時に想定クエリだけでなく、関連の言い回し（例：Wi-Fi中継機なら『2台』『複数台』）も見出し候補として洗い出す",
-      "商品点数は2〜3点に絞り、比較軸を1〜2個に明確化する（伸びている記事の平均productsは2.4）",
-      "季節性キーワード（peak_month）を狙う記事は、ピーク月の1〜2ヶ月前に公開し、記事タイプの新旧より季節タイミングを優先する",
-      "表示はあるがクリックが少ないテーマ（掃除機の静音性、Wi-Fi中継機など）は、続編として『2台設置』『比較してどっちが静か』のような派生キーワードで追加記事を企画する",
-      "ニッチすぎるガジェット系キーワード（USBハブ給電不足、静音キーボードなど）は検索ニーズの大きさを事前に再確認してから企画する"
+      "企画段階で、タイトルとキーワードに単位・具体的な数値（何畳・何W・何db・何分）を必ず1つ入れる",
+      "キーワード選定時に、場所・人数・台数などシチュエーションを明示した語（2階、一人暮らし、2人暮らし等）を軸に据え、類似表現のサジェストも事前に確認する",
+      "0表示が続いている記事群（furniture・gadgetの一部）は、公開前にサジェストキーワード調査を強化し、需要の薄いテーマを避ける",
+      "position5〜15位で停滞している記事は、クリックが伸びない理由（タイトルの悩み訴求不足）を仮説として次の企画に反映する"
     ],
     "writer_rules": [
-      "各商品紹介の節には、スペック数値（W数・dB・L容量・畳数など）を使った『この数値だから、こう使える』という用途説明を必ず1文入れる",
-      "FAQの質問文には、実際に検索された言い回し（『何畳まで使える？』『dBで言うとどれくらい？』など）をそのまま使う",
-      "タイトルとmeta descriptionの冒頭に、記事の結論や数値ベネフィットを前出しし、CTR改善を狙う（現状クリック0の記事が大半）",
-      "比較表の列見出しには単位を明記し、本文見出しにも単位語（W/dB/L/畳/cm）を含める",
-      "position5〜15の記事（vacuum-quiet-apartment, humidifier-tank-capacity-l-runtime, monitor-arm-thick-deskなど）は、導入文を『結論＋数値』で書き直し、クリックしたくなる一文を追加する",
-      "旧形式（選び方ガイド）のheating-dry-throat・foot-heater-efficientも健闘しているため、フォーマット変更より見出しの具体性を優先する"
+      "FAQの1問目は、実際に検索されたフレーズ（例：『掃除機 db』『2階 wifi 中継機』『一人暮らし 電気ケトル』）をできるだけそのままの言い回しで反映する",
+      "各商品紹介の節には、仕様データの具体的な数値（W数・畳数・dB・ml/h等）を使った用途の説明を必ず1文入れる",
+      "タイトルの前半（キーワード直後まで）に数値・単位を配置し、読者の疑問に即答する形にする（例：『〜は何dBか』『〜は何畳まで』）",
+      "比較表の数値は本文の見出し直下で一度言葉でも言い換えて説明し、表だけに情報を閉じ込めない",
+      "positionが5〜15位で停滞中の既存記事は、タイトルとディスクリプションの見直し（悩みの言い切り化）を優先的に検討する"
     ],
     "keyword_rules": [
-      "単位を含む具体語（dB・W・畳・L・cm・分・g）を含むキーワードを優先的に選ぶ",
-      "メインキーワードだけでなく、実際のクエリに出てきた派生ニーズ（『2台』『複数台』『どっち』など）をサブキーワードとして見出しに反映する",
-      "表示が全く伸びていないニッチガジェット系（USBハブ、静音キーボード等）より、季節家電・生活悩み系（加湿器・暖房・収納）の数値系キーワードを優先する",
-      "『何畳』『何db』『何リットル』のような“数値で答えが欲しい”検索意図のキーワードを積極的に拾う"
+      "『〜 何畳』『〜 何db』『〜 何W』など単位＋疑問形のキーワードを優先する",
+      "『2階』『一人暮らし』『2人暮らし』など居住状況を明示した語を掛け合わせる",
+      "『〜 どっち』『〜 2台』など選択に迷う場面を表す語を候補に加える",
+      "季節性（peak_month）はあくまで時期の目安とし、書き方の評価とは切り分けて判断する"
     ],
     "searched_phrases": [
       "パネルヒーター 何畳",
-      "二重窓 結露防止シート どっち",
+      "掃除機 db",
+      "掃除機 デシベル",
       "wi-fi 中継機 2台",
-      "wi-fi 中継機 複数台",
       "wifiルーター 2階建て おすすめ",
-      "ルーター 2階に設置 中継器",
-      "スマホスタンド 目線の高さ",
-      "スマホスタンド 角度",
-      "靴棚 奥行き",
-      "掃除機 db"
+      "電気ケトル 一人暮らし",
+      "電気ケトル おすすめ 一人暮らし",
+      "二重窓 結露防止シート どっち",
+      "webカメラ 逆光対策",
+      "換気扇 油汚れ洗剤 最強"
     ],
-    "total_impressions": 354,
-    "total_clicks": 7
+    "total_impressions": 445,
+    "total_clicks": 11
   },
   "articles": [
     {
@@ -107,7 +100,7 @@
       "keyword_in_title_head": false,
       "category": "appliance",
       "published_at": "2026-11-25",
-      "age_days": 12,
+      "age_days": 19,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 5403,
@@ -132,7 +125,7 @@
       "impressions": 2,
       "clicks": 0,
       "position": 3.5,
-      "impressions_per_week": 1.17,
+      "impressions_per_week": 0.74,
       "queries": []
     },
     {
@@ -143,7 +136,7 @@
       "keyword_in_title_head": true,
       "category": "appliance",
       "published_at": "2026-11-24",
-      "age_days": 13,
+      "age_days": 20,
       "format": "商品紹介",
       "products": 2,
       "body_chars": 5143,
@@ -169,7 +162,7 @@
       "impressions": 2,
       "clicks": 0,
       "position": 7.0,
-      "impressions_per_week": 1.08,
+      "impressions_per_week": 0.7,
       "queries": []
     },
     {
@@ -180,7 +173,7 @@
       "keyword_in_title_head": false,
       "category": "seasonal",
       "published_at": "2026-11-23",
-      "age_days": 14,
+      "age_days": 21,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 5325,
@@ -204,7 +197,7 @@
       "impressions": 12,
       "clicks": 0,
       "position": 7.3,
-      "impressions_per_week": 6.0,
+      "impressions_per_week": 4.0,
       "queries": [
         {
           "query": "パネルヒーター 何畳",
@@ -221,7 +214,7 @@
       "keyword_in_title_head": true,
       "category": "seasonal",
       "published_at": "2026-11-20",
-      "age_days": 17,
+      "age_days": 24,
       "format": "商品紹介",
       "products": 2,
       "body_chars": 4916,
@@ -244,10 +237,10 @@
       "description_chars": 82,
       "peak_month": 1,
       "url": "https://mekikilab.com/window-condensation-sheet-size-cm/",
-      "impressions": 12,
+      "impressions": 23,
       "clicks": 0,
-      "position": 13.6,
-      "impressions_per_week": 4.94,
+      "position": 9.2,
+      "impressions_per_week": 6.71,
       "queries": [
         {
           "query": "二重窓 結露防止シート どっち",
@@ -264,7 +257,7 @@
       "keyword_in_title_head": true,
       "category": "seasonal",
       "published_at": "2026-11-19",
-      "age_days": 18,
+      "age_days": 25,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 4683,
@@ -286,10 +279,10 @@
       "description_chars": 86,
       "peak_month": 1,
       "url": "https://mekikilab.com/electric-heater-wattage-cost/",
-      "impressions": 20,
+      "impressions": 21,
       "clicks": 0,
-      "position": 19.8,
-      "impressions_per_week": 7.78,
+      "position": 19.2,
+      "impressions_per_week": 5.88,
       "queries": []
     },
     {
@@ -300,7 +293,7 @@
       "keyword_in_title_head": true,
       "category": "appliance",
       "published_at": "2026-11-18",
-      "age_days": 19,
+      "age_days": 26,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 5175,
@@ -321,10 +314,10 @@
       "description_chars": 79,
       "peak_month": 1,
       "url": "https://mekikilab.com/humidifier-tank-capacity-l-runtime/",
-      "impressions": 14,
+      "impressions": 24,
       "clicks": 0,
-      "position": 8.3,
-      "impressions_per_week": 5.16,
+      "position": 7.9,
+      "impressions_per_week": 6.46,
       "queries": []
     },
     {
@@ -335,7 +328,7 @@
       "keyword_in_title_head": false,
       "category": "appliance",
       "published_at": "2026-11-17",
-      "age_days": 20,
+      "age_days": 27,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 5196,
@@ -371,7 +364,7 @@
       "keyword_in_title_head": true,
       "category": "appliance",
       "published_at": "2026-11-16",
-      "age_days": 21,
+      "age_days": 28,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 5945,
@@ -392,10 +385,10 @@
       "description_chars": 75,
       "peak_month": 1,
       "url": "https://mekikilab.com/humidifier-output-mlh-tatami/",
-      "impressions": 1,
+      "impressions": 3,
       "clicks": 0,
-      "position": 3.0,
-      "impressions_per_week": 0.33,
+      "position": 5.0,
+      "impressions_per_week": 0.75,
       "queries": []
     },
     {
@@ -406,7 +399,7 @@
       "keyword_in_title_head": true,
       "category": "furniture",
       "published_at": "2026-11-13",
-      "age_days": 24,
+      "age_days": 31,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 4706,
@@ -442,7 +435,7 @@
       "keyword_in_title_head": true,
       "category": "furniture",
       "published_at": "2026-11-12",
-      "age_days": 25,
+      "age_days": 32,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 4748,
@@ -478,7 +471,7 @@
       "keyword_in_title_head": true,
       "category": "furniture",
       "published_at": "2026-11-11",
-      "age_days": 26,
+      "age_days": 33,
       "format": "商品紹介",
       "products": 2,
       "body_chars": 4579,
@@ -499,10 +492,10 @@
       "description_chars": 77,
       "peak_month": null,
       "url": "https://mekikilab.com/shoe-rack-narrow/",
-      "impressions": 9,
+      "impressions": 19,
       "clicks": 0,
-      "position": 8.3,
-      "impressions_per_week": 2.42,
+      "position": 8.6,
+      "impressions_per_week": 4.75,
       "queries": [
         {
           "query": "靴棚 奥行き",
@@ -519,7 +512,7 @@
       "keyword_in_title_head": true,
       "category": "furniture",
       "published_at": "2026-11-10",
-      "age_days": 27,
+      "age_days": 34,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 5126,
@@ -544,7 +537,7 @@
       "impressions": 1,
       "clicks": 0,
       "position": 9.0,
-      "impressions_per_week": 0.26,
+      "impressions_per_week": 0.25,
       "queries": []
     },
     {
@@ -555,7 +548,7 @@
       "keyword_in_title_head": true,
       "category": "furniture",
       "published_at": "2026-11-09",
-      "age_days": 28,
+      "age_days": 35,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 4961,
@@ -591,7 +584,7 @@
       "keyword_in_title_head": true,
       "category": "furniture",
       "published_at": "2026-11-06",
-      "age_days": 31,
+      "age_days": 38,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 5008,
@@ -615,7 +608,7 @@
       "url": "https://mekikilab.com/chair-mat-flooring/",
       "impressions": 3,
       "clicks": 0,
-      "position": 4.0,
+      "position": 6.3,
       "impressions_per_week": 0.75,
       "queries": []
     },
@@ -627,7 +620,7 @@
       "keyword_in_title_head": true,
       "category": "gadget",
       "published_at": "2026-11-05",
-      "age_days": 32,
+      "age_days": 39,
       "format": "商品紹介",
       "products": 2,
       "body_chars": 5047,
@@ -649,11 +642,16 @@
       "description_chars": 78,
       "peak_month": null,
       "url": "https://mekikilab.com/wifi-extender-2nd-floor/",
-      "impressions": 50,
+      "impressions": 51,
       "clicks": 0,
-      "position": 10.8,
-      "impressions_per_week": 12.5,
+      "position": 10.7,
+      "impressions_per_week": 12.75,
       "queries": [
+        {
+          "query": "ルーター 2階に設置 中継器",
+          "impressions": 2,
+          "position": 10.5
+        },
         {
           "query": "wi-fi 中継機 2台",
           "impressions": 1,
@@ -675,11 +673,6 @@
           "position": 33.0
         },
         {
-          "query": "ルーター 2階に設置 中継器",
-          "impressions": 1,
-          "position": 10.0
-        },
-        {
           "query": "中継機 2台",
           "impressions": 1,
           "position": 17.0
@@ -694,7 +687,7 @@
       "keyword_in_title_head": true,
       "category": "gadget",
       "published_at": "2026-11-04",
-      "age_days": 33,
+      "age_days": 40,
       "format": "商品紹介",
       "products": 2,
       "body_chars": 4451,
@@ -715,10 +708,10 @@
       "description_chars": 87,
       "peak_month": null,
       "url": "https://mekikilab.com/phone-stand-angle/",
-      "impressions": 18,
+      "impressions": 22,
       "clicks": 1,
-      "position": 9.4,
-      "impressions_per_week": 4.5,
+      "position": 8.0,
+      "impressions_per_week": 5.5,
       "queries": [
         {
           "query": "スマホスタンド 目線の高さ",
@@ -740,7 +733,7 @@
       "keyword_in_title_head": false,
       "category": "gadget",
       "published_at": "2026-11-03",
-      "age_days": 34,
+      "age_days": 41,
       "format": "商品紹介",
       "products": 2,
       "body_chars": 4224,
@@ -761,10 +754,10 @@
       "description_chars": 77,
       "peak_month": null,
       "url": "https://mekikilab.com/sdcard-burst-write/",
-      "impressions": 3,
+      "impressions": 7,
       "clicks": 1,
-      "position": 6.0,
-      "impressions_per_week": 0.75,
+      "position": 3.7,
+      "impressions_per_week": 1.75,
       "queries": []
     },
     {
@@ -775,7 +768,7 @@
       "keyword_in_title_head": true,
       "category": "seasonal",
       "published_at": "2026-11-02",
-      "age_days": 35,
+      "age_days": 42,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 5563,
@@ -811,7 +804,7 @@
       "keyword_in_title_head": false,
       "category": "gadget",
       "published_at": "2026-10-30",
-      "age_days": 38,
+      "age_days": 45,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 5138,
@@ -847,7 +840,7 @@
       "keyword_in_title_head": true,
       "category": "gadget",
       "published_at": "2026-10-29",
-      "age_days": 39,
+      "age_days": 46,
       "format": "商品紹介",
       "products": 2,
       "body_chars": 4370,
@@ -882,7 +875,7 @@
       "keyword_in_title_head": true,
       "category": "gadget",
       "published_at": "2026-10-28",
-      "age_days": 40,
+      "age_days": 47,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 5457,
@@ -905,10 +898,10 @@
       "description_chars": 66,
       "peak_month": null,
       "url": "https://mekikilab.com/mousepad-large-desk/",
-      "impressions": 24,
+      "impressions": 29,
       "clicks": 0,
-      "position": 7.4,
-      "impressions_per_week": 6.0,
+      "position": 7.8,
+      "impressions_per_week": 7.25,
       "queries": []
     },
     {
@@ -919,7 +912,7 @@
       "keyword_in_title_head": true,
       "category": "gadget",
       "published_at": "2026-10-27",
-      "age_days": 41,
+      "age_days": 48,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 4994,
@@ -941,10 +934,10 @@
       "description_chars": 74,
       "peak_month": null,
       "url": "https://mekikilab.com/charger-multi-port/",
-      "impressions": 3,
+      "impressions": 5,
       "clicks": 0,
-      "position": 15.0,
-      "impressions_per_week": 0.75,
+      "position": 12.2,
+      "impressions_per_week": 1.25,
       "queries": []
     },
     {
@@ -955,7 +948,7 @@
       "keyword_in_title_head": true,
       "category": "gadget",
       "published_at": "2026-10-26",
-      "age_days": 42,
+      "age_days": 49,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 5276,
@@ -991,7 +984,7 @@
       "keyword_in_title_head": false,
       "category": "gadget",
       "published_at": "2026-10-23",
-      "age_days": 45,
+      "age_days": 52,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 6502,
@@ -1028,7 +1021,7 @@
       "keyword_in_title_head": true,
       "category": "gadget",
       "published_at": "2026-10-22",
-      "age_days": 46,
+      "age_days": 53,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 5156,
@@ -1051,10 +1044,10 @@
       "description_chars": 71,
       "peak_month": null,
       "url": "https://mekikilab.com/earphone-ear-pain/",
-      "impressions": 2,
+      "impressions": 1,
       "clicks": 0,
-      "position": 41.5,
-      "impressions_per_week": 0.5,
+      "position": 77.0,
+      "impressions_per_week": 0.25,
       "queries": [
         {
           "query": "イヤホン 耳が痛い",
@@ -1071,7 +1064,7 @@
       "keyword_in_title_head": true,
       "category": "gadget",
       "published_at": "2026-10-21",
-      "age_days": 47,
+      "age_days": 54,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 4721,
@@ -1107,7 +1100,7 @@
       "keyword_in_title_head": true,
       "category": "appliance",
       "published_at": "2026-10-20",
-      "age_days": 48,
+      "age_days": 55,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 5126,
@@ -1129,20 +1122,20 @@
       "description_chars": 71,
       "peak_month": null,
       "url": "https://mekikilab.com/vacuum-quiet-apartment/",
-      "impressions": 57,
-      "clicks": 0,
-      "position": 9.0,
-      "impressions_per_week": 14.25,
+      "impressions": 66,
+      "clicks": 1,
+      "position": 8.9,
+      "impressions_per_week": 16.5,
       "queries": [
         {
           "query": "掃除機 db",
-          "impressions": 14,
-          "position": 8.7
+          "impressions": 11,
+          "position": 8.9
         },
         {
           "query": "掃除機 デシベル",
           "impressions": 9,
-          "position": 9.8
+          "position": 7.8
         }
       ]
     },
@@ -1154,7 +1147,7 @@
       "keyword_in_title_head": true,
       "category": "appliance",
       "published_at": "2026-10-19",
-      "age_days": 49,
+      "age_days": 56,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 4424,
@@ -1174,15 +1167,30 @@
       "description_chars": 65,
       "peak_month": null,
       "url": "https://mekikilab.com/kettle-small-quiet/",
-      "impressions": 15,
+      "impressions": 24,
       "clicks": 0,
-      "position": 18.3,
-      "impressions_per_week": 3.75,
+      "position": 15.9,
+      "impressions_per_week": 6.0,
       "queries": [
+        {
+          "query": "電気ケトル 2人暮らし",
+          "impressions": 2,
+          "position": 11.0
+        },
+        {
+          "query": "電気ケトル おすすめ 一人暮らし",
+          "impressions": 2,
+          "position": 18.0
+        },
         {
           "query": "電気ケトル 一人暮らし",
           "impressions": 2,
           "position": 23.0
+        },
+        {
+          "query": "ケトル おすすめ 一人暮らし",
+          "impressions": 1,
+          "position": 29.0
         }
       ]
     },
@@ -1194,7 +1202,7 @@
       "keyword_in_title_head": true,
       "category": "furniture",
       "published_at": "2026-10-16",
-      "age_days": 52,
+      "age_days": 59,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 4137,
@@ -1230,7 +1238,7 @@
       "keyword_in_title_head": true,
       "category": "furniture",
       "published_at": "2026-10-15",
-      "age_days": 53,
+      "age_days": 60,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 3923,
@@ -1266,7 +1274,7 @@
       "keyword_in_title_head": true,
       "category": "furniture",
       "published_at": "2026-10-14",
-      "age_days": 54,
+      "age_days": 61,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 4571,
@@ -1302,7 +1310,7 @@
       "keyword_in_title_head": true,
       "category": "furniture",
       "published_at": "2026-10-13",
-      "age_days": 55,
+      "age_days": 62,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 4572,
@@ -1323,10 +1331,10 @@
       "description_chars": 76,
       "peak_month": null,
       "url": "https://mekikilab.com/office-chair-lumbar-budget/",
-      "impressions": 1,
+      "impressions": 0,
       "clicks": 0,
-      "position": 3.0,
-      "impressions_per_week": 0.25,
+      "position": null,
+      "impressions_per_week": 0.0,
       "queries": []
     },
     {
@@ -1337,7 +1345,7 @@
       "keyword_in_title_head": false,
       "category": "gadget",
       "published_at": "2026-10-12",
-      "age_days": 56,
+      "age_days": 63,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 5109,
@@ -1358,11 +1366,22 @@
       "description_chars": 72,
       "peak_month": null,
       "url": "https://mekikilab.com/webcam-backlight/",
-      "impressions": 29,
-      "clicks": 3,
-      "position": 5.2,
-      "impressions_per_week": 7.25,
-      "queries": []
+      "impressions": 36,
+      "clicks": 6,
+      "position": 6.3,
+      "impressions_per_week": 9.0,
+      "queries": [
+        {
+          "query": "webカメラ 逆光対策",
+          "impressions": 1,
+          "position": 16.0
+        },
+        {
+          "query": "zoom 逆光",
+          "impressions": 1,
+          "position": 26.0
+        }
+      ]
     },
     {
       "slug": "usb-hub-power-issue",
@@ -1372,7 +1391,7 @@
       "keyword_in_title_head": true,
       "category": "gadget",
       "published_at": "2026-10-09",
-      "age_days": 59,
+      "age_days": 66,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 3847,
@@ -1407,7 +1426,7 @@
       "keyword_in_title_head": false,
       "category": "gadget",
       "published_at": "2026-10-08",
-      "age_days": 60,
+      "age_days": 67,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 4004,
@@ -1441,7 +1460,7 @@
       "keyword_in_title_head": true,
       "category": "gadget",
       "published_at": "2026-10-07",
-      "age_days": 61,
+      "age_days": 68,
       "format": "商品紹介",
       "products": 2,
       "body_chars": 4007,
@@ -1476,7 +1495,7 @@
       "keyword_in_title_head": false,
       "category": "appliance",
       "published_at": "2026-10-06",
-      "age_days": 62,
+      "age_days": 69,
       "format": "商品紹介",
       "products": 2,
       "body_chars": 3636,
@@ -1510,7 +1529,7 @@
       "keyword_in_title_head": true,
       "category": "seasonal",
       "published_at": "2026-10-05",
-      "age_days": 63,
+      "age_days": 70,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 3479,
@@ -1532,20 +1551,25 @@
       "description_chars": 65,
       "peak_month": 12,
       "url": "https://mekikilab.com/static-electricity-winter/",
-      "impressions": 11,
+      "impressions": 15,
       "clicks": 1,
-      "position": 8.5,
-      "impressions_per_week": 2.75,
+      "position": 8.1,
+      "impressions_per_week": 3.75,
       "queries": [
         {
           "query": "ウィッグ 静電気",
-          "impressions": 1,
-          "position": 5.0
+          "impressions": 3,
+          "position": 3.0
         },
         {
           "query": "髪の毛 静電気 スプレー",
+          "impressions": 2,
+          "position": 16.5
+        },
+        {
+          "query": "冬の静電気で髪表面の浮き毛が気になる人向けのヘアケア商品を比較",
           "impressions": 1,
-          "position": 20.0
+          "position": 9.0
         }
       ]
     },
@@ -1557,7 +1581,7 @@
       "keyword_in_title_head": true,
       "category": "seasonal",
       "published_at": "2026-10-02",
-      "age_days": 66,
+      "age_days": 73,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 3541,
@@ -1576,15 +1600,40 @@
       "description_chars": 71,
       "peak_month": 12,
       "url": "https://mekikilab.com/range-hood-grease/",
-      "impressions": 2,
+      "impressions": 8,
       "clicks": 0,
-      "position": 5.5,
-      "impressions_per_week": 0.5,
+      "position": 26.1,
+      "impressions_per_week": 2.0,
       "queries": [
+        {
+          "query": "換気扇掃除 洗剤",
+          "impressions": 2,
+          "position": 11.0
+        },
+        {
+          "query": "レンジ フード 油 汚れ 洗剤",
+          "impressions": 1,
+          "position": 69.0
+        },
+        {
+          "query": "レンジフード 油汚れ 洗剤",
+          "impressions": 1,
+          "position": 11.0
+        },
+        {
+          "query": "換気扇 油汚れ洗剤 最強",
+          "impressions": 1,
+          "position": 24.0
+        },
         {
           "query": "換気扇 洗剤",
           "impressions": 1,
           "position": 10.0
+        },
+        {
+          "query": "換気扇掃除 洗剤 ランキング",
+          "impressions": 1,
+          "position": 72.0
         }
       ]
     },
@@ -1596,7 +1645,7 @@
       "keyword_in_title_head": true,
       "category": "seasonal",
       "published_at": "2026-10-01",
-      "age_days": 67,
+      "age_days": 74,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 3156,
@@ -1618,10 +1667,10 @@
       "description_chars": 52,
       "peak_month": 1,
       "url": "https://mekikilab.com/window-condensation/",
-      "impressions": 1,
+      "impressions": 0,
       "clicks": 0,
-      "position": 9.0,
-      "impressions_per_week": 0.25,
+      "position": null,
+      "impressions_per_week": 0.0,
       "queries": []
     },
     {
@@ -1632,7 +1681,7 @@
       "keyword_in_title_head": true,
       "category": "seasonal",
       "published_at": "2026-09-30",
-      "age_days": 68,
+      "age_days": 75,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 3775,
@@ -1668,7 +1717,7 @@
       "keyword_in_title_head": true,
       "category": "seasonal",
       "published_at": "2026-09-30",
-      "age_days": 68,
+      "age_days": 75,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 4054,
@@ -1703,7 +1752,7 @@
       "keyword_in_title_head": true,
       "category": "seasonal",
       "published_at": "2026-09-29",
-      "age_days": 69,
+      "age_days": 76,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 5078,
@@ -1740,7 +1789,7 @@
       "keyword_in_title_head": true,
       "category": "seasonal",
       "published_at": "2026-09-28",
-      "age_days": 70,
+      "age_days": 77,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 5013,
@@ -1765,7 +1814,7 @@
       "url": "https://mekikilab.com/kotatsu-small-room/",
       "impressions": 4,
       "clicks": 0,
-      "position": 8.5,
+      "position": 9.0,
       "impressions_per_week": 1.0,
       "queries": []
     },
@@ -1777,7 +1826,7 @@
       "keyword_in_title_head": true,
       "category": "seasonal",
       "published_at": "2026-09-25",
-      "age_days": 73,
+      "age_days": 80,
       "format": "選び方ガイド（旧形式）",
       "products": 0,
       "body_chars": 2974,
@@ -1796,10 +1845,10 @@
       "description_chars": 70,
       "peak_month": 12,
       "url": "https://mekikilab.com/heating-dry-throat/",
-      "impressions": 13,
+      "impressions": 16,
       "clicks": 0,
       "position": 5.4,
-      "impressions_per_week": 3.25,
+      "impressions_per_week": 4.0,
       "queries": []
     },
     {
@@ -1810,7 +1859,7 @@
       "keyword_in_title_head": true,
       "category": "furniture",
       "published_at": "2026-09-24",
-      "age_days": 74,
+      "age_days": 81,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 5134,
@@ -1847,7 +1896,7 @@
       "keyword_in_title_head": true,
       "category": "gadget",
       "published_at": "2026-09-23",
-      "age_days": 75,
+      "age_days": 82,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 5233,
@@ -1869,10 +1918,10 @@
       "description_chars": 67,
       "peak_month": 12,
       "url": "https://mekikilab.com/printer-newyear-cards/",
-      "impressions": 7,
+      "impressions": 10,
       "clicks": 0,
-      "position": 4.9,
-      "impressions_per_week": 1.75,
+      "position": 6.6,
+      "impressions_per_week": 2.5,
       "queries": []
     },
     {
@@ -1883,7 +1932,7 @@
       "keyword_in_title_head": true,
       "category": "appliance",
       "published_at": "2026-09-22",
-      "age_days": 76,
+      "age_days": 83,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 4785,
@@ -1919,7 +1968,7 @@
       "keyword_in_title_head": true,
       "category": "seasonal",
       "published_at": "2026-09-22",
-      "age_days": 76,
+      "age_days": 83,
       "format": "選び方ガイド（旧形式）",
       "products": 0,
       "body_chars": 2744,
@@ -1938,10 +1987,10 @@
       "description_chars": 52,
       "peak_month": 12,
       "url": "https://mekikilab.com/foot-heater-efficient/",
-      "impressions": 8,
+      "impressions": 9,
       "clicks": 0,
-      "position": 6.4,
-      "impressions_per_week": 2.0,
+      "position": 6.9,
+      "impressions_per_week": 2.25,
       "queries": []
     },
     {
@@ -1952,7 +2001,7 @@
       "keyword_in_title_head": true,
       "category": "gadget",
       "published_at": "2026-09-21",
-      "age_days": 77,
+      "age_days": 84,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 5812,
@@ -1975,10 +2024,10 @@
       "description_chars": 74,
       "peak_month": null,
       "url": "https://mekikilab.com/monitor-arm-thick-desk/",
-      "impressions": 5,
+      "impressions": 7,
       "clicks": 0,
-      "position": 10.6,
-      "impressions_per_week": 1.25,
+      "position": 8.6,
+      "impressions_per_week": 1.75,
       "queries": []
     },
     {
@@ -1989,7 +2038,7 @@
       "keyword_in_title_head": true,
       "category": "gadget",
       "published_at": "2026-09-18",
-      "age_days": 80,
+      "age_days": 87,
       "format": "商品紹介",
       "products": 3,
       "body_chars": 5088,
